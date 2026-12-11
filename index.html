@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPS Genie — Realistic Android GPS Route Simulator</title>
+  <meta name="description" content="GPS Genie for Android: realistic GPS route simulation, Drive From Here nearby route generator, posted speed-limit enforcement, turn-aware braking, and automated drive scheduling." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a27;
+      --border: #243044;
+      --text: #eef2f8;
+      --muted: #9aa7bd;
+      --violet: #7c3aed;
+      --cyan: #06b6d4;
+      --emerald: #10b981;
+      --indigo: #4f46e5;
+      --gold: #f59e0b;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f6fa;
+        --surface: #ffffff;
+        --border: #dce3ee;
+        --text: #111827;
+        --muted: #4b5563;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { text-align: center; margin-bottom: 44px; }
+    .logo {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      box-shadow: 0 12px 32px rgba(79, 70, 229, 0.22);
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 2.3rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 10px; }
+    .tagline { color: var(--muted); font-size: 1.05rem; max-width: 600px; margin: 0 auto 24px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-primary { background: linear-gradient(135deg, var(--violet), var(--indigo)); color: #fff; }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 36px 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .card h2 { font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .pill {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .p-violet { background: rgba(124, 58, 237, 0.16); color: var(--violet); }
+    .p-cyan { background: rgba(6, 182, 212, 0.16); color: var(--cyan); }
+    .p-emerald { background: rgba(16, 185, 129, 0.16); color: var(--emerald); }
+    .p-gold { background: rgba(245, 158, 11, 0.16); color: var(--gold); }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="logo" src="icon.png" alt="GPS Genie Logo" />
+      <h1>GPS Genie</h1>
+      <p class="tagline">
+        Realistic Android GPS route simulation with GPU vector maps, nearby route generation, posted speed-limit following, natural corner braking, and automated drive scheduling.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="privacy-policy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="https://github.com/gaganpree99/gaganpree99.github.io/issues" target="_blank" rel="noopener">Support &amp; Feedback</a>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <span class="pill p-violet">Vector Maps</span>
+        <h2>MapLibre GPU Maps &amp; 3D HUD</h2>
+        <p>Light Streets, Dark Vector, and Satellite Hybrid layers with 3D heading-up tracking and a live posted speed-limit sign.</p>
+      </div>
+      <div class="card">
+        <span class="pill p-cyan">Route Engine</span>
+        <h2>Drive From Here &amp; Generator</h2>
+        <p>Generate one-way or return-to-start loop routes (5–100 km) following real OpenStreetMap road speed limits with turn-aware deceleration.</p>
+      </div>
+      <div class="card">
+        <span class="pill p-emerald">Automation</span>
+        <h2>Built-In Drive Scheduler</h2>
+        <p>Schedule recurring or one-time drives with randomized start windows, route pools, lock-screen live updates, and Doze-safe alarms.</p>
+      </div>
+      <div class="card">
+        <span class="pill p-gold">Controls</span>
+        <h2>Dual Stop Modes &amp; History</h2>
+        <p>Pause in place, smoothly brake to 0 km/h along the road, preview full telemetry before playing, and promote favorite routes with one tap.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 GPS Genie (<code>com.gpsgenie.app</code>)</span>
+      <span>
+        <a href="privacy-policy.html">Privacy Policy</a> &middot;
+        <a href="app-ads.txt">app-ads.txt</a> &middot;
+        <a href="https://github.com/gaganpree99/gaganpree99.github.io/issues" target="_blank" rel="noopener">Support</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

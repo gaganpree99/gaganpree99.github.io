@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GPS Genie</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a27;
+      --border: #243044;
+      --text: #eef2f8;
+      --muted: #9aa7bd;
+      --accent: #06b6d4;
+      --violet: #7c3aed;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f6fa;
+        --surface: #ffffff;
+        --border: #dce3ee;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #4f46e5;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 40px 20px 72px; }
+    .top { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+    .top img { width: 48px; height: 48px; border-radius: 50%; }
+    .top a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    h1 { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { font-size: 1.18rem; margin-top: 26px; margin-bottom: 10px; }
+    p, li { color: var(--text); font-size: 0.96rem; margin-bottom: 10px; }
+    ul { padding-left: 22px; margin-bottom: 12px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background: rgba(124, 58, 237, 0.12);
+      padding: 1px 6px;
+      border-radius: 6px;
+    }
+    a { color: var(--accent); }
+    .summary-box {
+      border-left: 3px solid var(--violet);
+      background: rgba(124, 58, 237, 0.08);
+      padding: 14px 16px;
+      border-radius: 0 12px 12px 0;
+      margin-bottom: 20px;
+    }
+    .summary-box p { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <img src="icon.png" alt="GPS Genie Logo" />
+      <div>
+        <strong>GPS Genie</strong><br />
+        <a href="index.html">&larr; Back to Home</a>
+      </div>
+    </div>
+
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Application: <strong>GPS Genie</strong> (<code>com.gpsgenie.app</code>) &middot; Effective Date: December 11, 2026
+      </p>
+
+      <div class="summary-box">
+        <p>
+          <strong>Plain-English Summary:</strong> GPS Genie does not require an account, does not operate developer tracking servers, and does not sell your personal information. Your saved GPX routes, schedules, and playback history stay privately on your device. Third-party services are used strictly for map tiles, on-demand route generation, optional ads (Google AdMob), and optional ad-free upgrades (Google Play Billing).
+        </p>
+      </div>
+
+      <h2>1. Information We Do Not Collect</h2>
+      <p>
+        GPS Genie does not ask for your name, email address, phone number, contacts, photos, or account credentials. We do not maintain a developer backend database of user profiles or location history.
+      </p>
+
+      <h2>2. Location Data &amp; Android Permissions</h2>
+      <p>GPS Genie requests location permissions solely to deliver its core GPS simulation and route-generation functionality:</p>
+      <ul>
+        <li>
+          <strong>Precise &amp; Approximate Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong>
+          Used locally on your device to center the map on startup and as the starting point when you choose <em>Drive From Here</em> or <em>Generate Nearby Routes</em>.
+        </li>
+        <li>
+          <strong>Background Location &amp; Location Foreground Service (<code>ACCESS_BACKGROUND_LOCATION</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong>
+          Used solely to continue active or user-scheduled simulated GPX route playback while the screen is locked or another app is in the foreground, always accompanied by a visible Android foreground notification.
+        </li>
+        <li>
+          <strong>Mock Location Provider (<code>ACCESS_MOCK_LOCATION</code>):</strong>
+          Used only when you explicitly select GPS Genie as the Mock Location App in Android Developer Options to feed simulated route coordinates to your device's location providers.
+        </li>
+        <li>
+          <strong>Notifications &amp; Exact Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong>
+          Used solely to show live playback controls and trigger drive schedules you explicitly create.
+        </li>
+      </ul>
+
+      <h2>3. Local Storage on Your Device</h2>
+      <p>
+        Saved GPX route files, temporary quick-drive routes, drive history entries, favorites, app settings, and scheduled drive windows are stored exclusively inside GPS Genie's private app storage on your device. You can delete individual history entries, saved routes, or schedules inside the app at any time, or remove all local data by clearing app storage or uninstalling GPS Genie.
+      </p>
+
+      <h2>4. Third-Party Services &amp; Data Sharing</h2>
+      <p>When you use online features of GPS Genie, requests are sent directly from your device to the following third-party providers under their respective privacy policies:</p>
+      <ul>
+        <li>
+          <strong>Map Tiles &amp; Vector Styles (OpenFreeMap, OpenStreetMap, Esri World Imagery):</strong>
+          When viewing the map, your device requests map tiles for the visible viewport along with standard network metadata (IP address).
+        </li>
+        <li>
+          <strong>Route Generation &amp; Road Speed Limits (OSRM / OpenStreetMap Overpass):</strong>
+          When you tap <em>Drive From Here</em> or <em>Generate Routes</em>, start and destination coordinates (without any personal identifier) are sent to routing endpoints to compute road-following routes and posted speed limits.
+        </li>
+        <li>
+          <strong>Advertising &amp; Consent (Google AdMob &amp; Google UMP SDK):</strong>
+          The free version of GPS Genie displays occasional pre-drive interstitial ads powered by Google AdMob. Google Mobile Ads may collect device identifiers (including the Android Advertising ID via <code>com.google.android.gms.permission.AD_ID</code>), coarse IP-based location, ad interaction data, and crash/performance diagnostics as described in
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google's Privacy &amp; Terms</a>.
+          In regions where consent is required (including the EEA, UK, and applicable US states), GPS Genie presents Google's User Messaging Platform (UMP) consent dialog. You can update your ad consent choices anytime in <strong>Settings &rarr; About &rarr; Privacy &amp; Ad Preferences</strong>, reset or delete your Android Advertising ID in Android Settings, or permanently disable all ads via the one-time <em>Remove Ads</em> purchase.
+        </li>
+        <li>
+          <strong>In-App Purchases (Google Play Billing):</strong>
+          The optional one-time <em>Remove Ads</em> upgrade is processed exclusively by Google Play. GPS Genie never receives your payment card or billing address—only a non-sensitive entitlement confirmation from Google Play.
+        </li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        GPS Genie is a developer and navigation simulation utility intended for general audiences and is not directed to children under the age of 13 (or the applicable digital consent age in your jurisdiction). We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>6. Data Security &amp; Retention</h2>
+      <p>
+        Network traffic to routing, map, advertising, and Play Billing endpoints uses encrypted HTTPS/TLS connections. Because GPS Genie does not store user accounts or personal data on developer servers, there is no server-side personal data to retain or delete; uninstalling the app removes all locally stored routes, settings, and history.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy if app features or third-party SDKs change. Updates will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have questions or privacy requests regarding GPS Genie, please contact the developer by opening an issue at
+        <a href="https://github.com/gaganpree99/gaganpree99.github.io/issues" target="_blank" rel="noopener">github.com/gaganpree99/gaganpree99.github.io/issues</a>.
+      </p>
+    </article>
+  </div>
+</body>
+</html>

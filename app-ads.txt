@@ -1,0 +1,5 @@
+# Authorized Sellers for Apps (app-ads.txt) for GPS Genie (com.gpsgenie.app)
+# Replace pub-0000000000000000 below with your real AdMob Publisher ID from:
+# Google AdMob Console -> Settings -> Account information -> Publisher ID
+# Served at https://gaganpree99.github.io/app-ads.txt
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
